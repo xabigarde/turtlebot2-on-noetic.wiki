@@ -44,5 +44,8 @@ Make sure that you are calling the PLUGINLIB_EXPORT_CLASS macro in the library c
 Error string: Could not load library (Poco exception = librealsense2.so.2.44: cannot open shared object file: No such file or directory)
 ```
 
+# Clone the modified Turtlebot2 packages from xabigarde
 
+Support for the Intel RealSense D435 camera was added to the Turtlebot2 packages in xabigarde's fork: https://github.com/xabigarde/turtlebot
+So now add this repo as a new remote to your existing local git repository, and pull the egokituz_noetic branch.
 
